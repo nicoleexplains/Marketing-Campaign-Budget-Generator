@@ -1,0 +1,5 @@
+{
+  "name": "Marketing Campaign Budget Generator",
+  "description": "An application to generate a detailed, bottom-up project budget for a 3-month marketing campaign. It itemizes expenses by phase, calculates a contingency buffer, and allows exporting the report as a PDF.",
+  "requestFramePermissions": []
+}
